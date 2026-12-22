@@ -1,0 +1,17 @@
+*.[bB][iI][nN]
+*.o
+*.raw
+*.elf
+*.zip
+*.log
+*.exe
+*.dll
+__pycache__/
+.venv/
+build/
+dist/
+.env
+*.NEF
+*.jpg
+*.mp4
+*.MOV
